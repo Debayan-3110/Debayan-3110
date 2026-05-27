@@ -1,4 +1,12 @@
-<h1 align="center">Hi , I'm Debayan Das</h1>
+<div align="center">
+
+<!-- Typing animation banner -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=750&lines=Hey!+I'm+DebayanDas+%F0%9F%91%8B;AI%2FML+%26+Data+Analytics+Student+%F0%9F%A4%96;Building+Real-World+Projects+%F0%9F%94%A5;Turning+Complex+Problems+into+Simple+Code+%F0%9F%A7%A9;Always+Learning+%7C+Always+Building+%F0%9F%9A%80)](https://git.io/typing-svg)
+
+<img src="https://komarev.com/ghpvc/?username=rajamanraj0000-pixel&label=Profile+Views&color=6C63FF&style=flat-square" alt="Profile Views" />
+
+</div>
+
 <h3 align="center">Machine Learning Engineer | Python Developer | </h3>
 
 ---
